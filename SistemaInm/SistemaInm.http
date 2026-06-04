@@ -1,0 +1,6 @@
+@SistemaInm_HostAddress = http://localhost:5238
+
+GET {{SistemaInm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

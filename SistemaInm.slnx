@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SistemaInm.Domain/SistemaInm.Domain.csproj" Id="e2243a10-5b0a-4978-8ccc-370870a67e73" />
+  <Project Path="SistemaInm.Repository/SistemaInm.Repository.csproj" Id="bf0dfd20-40dc-4579-97ea-d53523e6e91c" />
+  <Project Path="SistemaInm.Services/SistemaInm.Services.csproj" Id="2a02b77b-5ac6-43d5-b844-de14ef0d5413" />
+  <Project Path="SistemaInm/SistemaInm.csproj" />
+</Solution>
